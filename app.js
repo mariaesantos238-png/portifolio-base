@@ -1,15 +1,15 @@
 const portfolio = {
     "tema": {
-        "corPrimaria": "#2563eb",
-        "corFundo": "#0f172a",
-        "corCard": "#1e293b",
-        "corTexto": "#f8fafc"
+        "corPrimaria": "#9B8AD8",
+        "corFundo": "#F7F5FC",
+        "corCard": "#FFFFFF",
+        "corTexto": "#000000"
     },
     "perfil": {
-        "nome": "Seu Nome Aqui",
+        "nome": "Maria Eduarda",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
-        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "resumo": "Apaixonada por resolver problemas com código, design,  aprender novas tecnologias e construir projetos práticos.",
+        "foto": "./avatar-placeholder.png",
         "links": [
             {
                 "rotulo": "GitHub",
